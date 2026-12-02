@@ -1,0 +1,11 @@
+# 编译产物
+*.exe
+*.out
+*.o
+*.obj
+*.ilk
+*.pdb
+
+# 系统垃圾文件
+.DS_Store
+Thumbs.db
